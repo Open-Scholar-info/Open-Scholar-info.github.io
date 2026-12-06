@@ -23,7 +23,7 @@ He hoped that reviewers would be persuaded to submit open reviews not only by th
 
 Reviews will be citable and readers will be able to rate them. The Libre platform will also present various metrics about article usage.
 
-The idea for Libre was first set out in the 2010 *Scientometrics* paper “[Natural selection of academic papers](http://academia.edu/1222917/Natural_selection_of_academic_papers)” co-authored by Dr Perakakis and the other two founders of Open Scholar.
+The idea for Libre was first set out in the 2010 *Scientometrics* paper “[Natural selection of academic papers](https://doi.org/10.1007/s11192-010-0253-1)” co-authored by Dr Perakakis and the other two founders of Open Scholar.
 
 The trio could have published “20 papers each” in the time it had taken to set up Libre, Dr Perakakis said. “But we decided this is a lot more important to do,” he added.
 

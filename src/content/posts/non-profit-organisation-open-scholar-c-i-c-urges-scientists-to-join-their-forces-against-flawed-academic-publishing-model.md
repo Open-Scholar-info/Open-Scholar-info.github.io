@@ -7,7 +7,7 @@ categories:
   - "blog"
 ---
 
-## [**Media release about Open Scholar and the LIBRE project**](http://www.journalism.co.uk/press-releases/non-profit-organisation-open-scholar-c-i-c--urges-scientists-to-join-their-forces-against-flawed-academic-publishing-model/s66/a552352/ "press-release")
+## [**Media release about Open Scholar and the LIBRE project**](https://web.archive.org/web/20191015192655/https://www.journalism.co.uk/press-releases/non-profit-organisation-open-scholar-c-i-c--urges-scientists-to-join-their-forces-against-flawed-academic-publishing-model/s66/a552352/ "press-release")
 
 "Considering the capability of today’s technology, it wouldn’t be unreasonable to assume that scientists and researchers are able to collaborate and access each other’s work easier than ever before. However, that assumption would be wrong."
 

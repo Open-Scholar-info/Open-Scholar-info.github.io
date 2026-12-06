@@ -53,7 +53,7 @@ More information about the event:
 
 Read the announcement at the OpenAIRE blog:
 
-<https://blogs.openaire.eu/?p=775>
+[https://blogs.openaire.eu/?p=775](https://web.archive.org/web/20170606142250/https://blogs.openaire.eu/?p=775)
 
  
 

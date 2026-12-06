@@ -9,7 +9,7 @@ categories:
 
 *By Pandelis Perakakis*
 
-*Originally published in <http://blog.euroscientist.com/open-scientists-in-the-shoes-of-frustrated-academics-part-i-open-minded-scepticism/>*
+*Originally published in [http://blog.euroscientist.com/open-scientists-in-the-shoes-of-frustrated-academics-part-i-open-minded-scepticism/](https://web.archive.org/web/20170614213726/http://blog.euroscientist.com/open-scientists-in-the-shoes-of-frustrated-academics-part-i-open-minded-scepticism/)*
 
 Last week I was in Oslo, invited by the organising committee of [Eurodoc2017](http://eurodoc-oslo2017.org), to give an introductory talk on Open Science [1]. One thing that became apparent during this two-day event was that, although irresistibly trendy, Open Science remains an elusive concept. Many continue to confuse Open Science with Open Access, not to mention that almost everyone still thinks Open Access is equivalent to publishing in open access journals. In this series of posts, I will discuss a few issues that will hopefully help clarify the meaning of Open Science, why is it important, and how individual scientists can make a difference. I will start by offering my definition of Science, its purpose, and the correct approach to maximise its benefits.
 

@@ -7,11 +7,11 @@ categories:
   - "blog"
 ---
 
-[Leer la noticia en Español](http://www.universoabierto.com/22180/desarrollo-del-primer-modulo-de-revision-cientifica-para-repositorios/)
+[Leer la noticia en Español](https://web.archive.org/web/20171027093213/http://www.universoabierto.com/22180/desarrollo-del-primer-modulo-de-revision-cientifica-para-repositorios)
 
 Why aren't articles on arXiv —or any other open access repository— formally credited as publications? What is it exactly that separates open access repositories from publishers? The simple answer is that publications in journals come with an amorphous quality indicator associated with the journal's perceived prestige. Articles posted on a repository on the other hand, are considered to be "provided at the reader's own risk", as they are not accompanied by any measurable guarantee of their scientific merit. We think the time has come to change all that.
 
-With the [support of OpenAIRE](https://www.openaire.eu/news/news-events/openaire-open-peer-review-tenders), Open Scholar will coordinate a consortium of five partners to develop the first Open Peer Review Module (OPRM) for open access repositories. Our partners that will deliver this work include:
+With the [support of OpenAIRE](https://web.archive.org/web/20150915102434/https://www.openaire.eu/news/news-events/openaire-open-peer-review-tenders), Open Scholar will coordinate a consortium of five partners to develop the first Open Peer Review Module (OPRM) for open access repositories. Our partners that will deliver this work include:
 
 1. The institutional repository of the Spanish National Research Council ([DIGITAL.CSIC](http://digital.csic.es))
 2. The repository of the Spanish Oceanographic Institute ([e-IEO](http://www.repositorio.ieo.es/e-ieo/))
@@ -34,7 +34,7 @@ The OPRM will initially be tested on the two repositories that form our consorti
 
 The potential impact of this testing is high for the sheer volume and diversification of research outputs typologies available in the platform, its multidisciplinarity, and the repository’s track record in enriching its infrastructure with value added services to measure research impact along traditional and emerging lines. In fact, with over 110,000 works DIGITAL.CSIC offers an ideal platform to test the OPRM prototype on a wide digital collection comprising publications, grey literature, datasets, software code, conference objects, working papers and reports, policy documents, theses, blog postings, preprint articles and many more. Further, such variety of research outputs spans across 8 broad scientific areas ranging from hard sciences to social sciences and humanities, which will allow to experiment with the emerging review approaches on very diverse disciplines and thus identify likely discipline- specific behavior and community patterns.
 
-All the code generated in this project will become available in public code repositories (github), documented and made configurable enough so that others can change it to match their own configurations, and following accepted best-practices regarding code contributions in open source projects. We strongly advocate release of the code under the same license as that used for DSpace general code, i.e. a BSD License, explained here: <http://owl.li/NPB6V>. It is important to note that the code will not include third-party software, libraries or code dependencies which are not compatible with these licenses.
+All the code generated in this project will become available in public code repositories (github), documented and made configurable enough so that others can change it to match their own configurations, and following accepted best-practices regarding code contributions in open source projects. We strongly advocate release of the code under the same license as that used for DSpace general code, i.e. a BSD License, explained here: <https://github.com/DSpace/DSpace/blob/main/LICENSE>. It is important to note that the code will not include third-party software, libraries or code dependencies which are not compatible with these licenses.
 
 In summary, the OPRM aims to capitalise on the existing infrastructure offered by open access repositories and to enable their conversion into fully-functional evaluation platforms with associated quality metrics. This repository-based evaluation process can run in parallel to traditional journal peer review and will:
 

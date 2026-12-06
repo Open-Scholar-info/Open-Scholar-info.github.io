@@ -13,7 +13,7 @@ The meeting began with a brief introduction to Open Scholar C.I.C. and the LIBRE
 
 **A) Building partnerships:**
 
-1. By contacting like-minded colleagues and inviting them to become **members** by filling out the membership request form at: <http://www.openscholar.info/members/>. It is important to clarify that we are a **not-for-profit** organization offering **free services** and that there are no economic or other obligations involved in becoming a member.
+1. By contacting like-minded colleagues and inviting them to become **members** by filling out the membership request form at: [https://openscholar.info/about/](/about/). It is important to clarify that we are a **not-for-profit** organization offering **free services** and that there are no economic or other obligations involved in becoming a member.
 2. By creating a list of influential individuals (renowned scientists, and open access advocates) and to consider inviting them to become members of our **advisory board**.
 3. By contacting colleagues responsible for institutional **repositories** and **libraries** as well as **journal editors** in order to inform them about the project and to discuss the possibility of collaboration.
 4. By seeking **endorsements** from our own institutions (Universities, Research Centres, Foundations, Associations, etc). An endorsement consists of providing a statement supporting our cause (an **endorsement statement** will be provided in the desired language) and permission to use the institution’s logo on our website.
